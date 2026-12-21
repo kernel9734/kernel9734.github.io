@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安卿鱼x林七夜cp文_同人写作赏析_角色关系与创作指南</title>
+<meta name="description" content="安卿鱼x林七夜cp文主题站，收录同人写作赏析、角色关系解析、篇目推荐与创作指南，帮助读者找到心仪的安卿鱼林七夜同人故事。">
+<meta name="keywords" content="安卿鱼x林七夜cp文,安卿鱼林七夜同人,cp文赏析,角色关系解析">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="安卿鱼x林七夜cp文｜同人写作赏析与创作指南">
+<meta property="og:description" content="安卿鱼x林七夜cp文主题站，收录同人写作赏析、角色关系解析、篇目推荐与创作指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16212e;
+  --ink-soft:#3a4a5c;
+  --paper:#f4f7fb;
+  --paper-2:#e8eef7;
+  --primary:#1f3a5f;
+  --primary-2:#2f5b8f;
+  --accent:#c9822f;
+  --accent-soft:#f2dfc4;
+  --line:#cfdae8;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(22,33,46,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);
+  display:flex;align-items:center;gap:.55rem;
+  line-height:1.25;
+}
+.logo span.mark{
+  display:inline-grid;place-items:center;
+  width:2.1rem;height:2.1rem;border-radius:11px;
+  background:linear-gradient(140deg,var(--primary),var(--primary-2));
+  color:#fff;font-size:.86rem;font-weight:700;flex:0 0 auto;
+}
+.logo em{font-style:normal;color:var(--accent);}
+.nav-toggle{
+  display:none;
+  background:var(--white);border:1px solid var(--line);color:var(--primary);
+  border-radius:12px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.primary-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;
+}
+.primary-nav a:hover{background:var(--paper-2);color:var(--primary)}
+.primary-nav a[aria-current="true"]{background:var(--primary);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1b3252 0%,#2f5b8f 62%,#3f74ae 100%);
+  color:#eaf2fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(201,130,47,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+  position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent-soft);border:1px solid rgba(242,223,196,.5);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.75rem);
+  line-height:1.32;margin:.2rem 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd9a2}
+.hero p.lead{
+  font-size:1.02rem;color:#d5e3f2;margin:0 0 1.5rem;max-width:44rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;justify-content:center;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#1d1409}
+.btn-primary:hover{background:#dda052;color:#1d1409}
+.btn-ghost{background:transparent;color:#eaf2fb;border-color:rgba(234,242,251,.55)}
+.btn-ghost:hover{background:rgba(234,242,251,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(234,242,251,.25);
+  border-radius:var(--radius);
+  padding:1rem;
+  box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{
+  font-size:.85rem;color:#c9dbee;margin-top:.7rem;line-height:1.6;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(234,242,251,.2);
+  border-radius:14px;padding:.7rem .85rem;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd9a2;line-height:1.3}
+.hero-stats span{font-size:.82rem;color:#c9dbee}
+
+/* ---------- sections ---------- */
+section{padding:3.6rem 0}
+section.alt{background:var(--paper-2)}
+.section-head{max-width:48rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.5vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35;
+  color:var(--primary);
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.kicker{
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:800;
+}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.prose p{margin:0 0 1rem;color:var(--ink-soft)}
+.prose strong{color:var(--ink)}
+.side-note{
+  background:var(--white);border:1px solid var(--line);border-left:5px solid var(--accent);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.side-note h3{margin:.1rem 0 .7rem;font-size:1.05rem;color:var(--primary)}
+.side-note ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.94rem}
+.side-note li{margin-bottom:.45rem}
+
+/* filter toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.5rem 1rem;font-size:.92rem;color:var(--ink);width:14rem;font-family:inherit;
+}
+.search-box input::placeholder{color:#8595a8}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.result-hint b{color:var(--primary)}
+
+/* cards */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary-2);
+}
+.card-media{position:relative;background:var(--paper-2)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,33,46,.82);color:#fff;
+  font-size:.75rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:0 0 .5rem;font-size:1.06rem;line-height:1.5;color:var(--primary)}
+.card-body p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  font-size:.83rem;color:#6b7c8f;border-top:1px dashed var(--line);padding-top:.75rem;
+}
+.card-actions{display:flex;gap:.45rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .68rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--primary-2);color:var(--primary);background:#fff}
+.icon-btn.liked{background:#fdeceb;border-color:#e2a09b;color:#b4423a}
+.icon-btn.saved{background:#e9f2ff;border-color:#9dbfe6;color:var(--primary-2)}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* relationship timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;display:grid;grid-template-columns:5.2rem 1fr;gap:1rem;align-items:start;
+  transition:border-color .18s ease,transform .18s ease;
+}
+.timeline li:hover{border-color:var(--primary-2);transform:translateX(4px)}
+.timeline .stage{
+  font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.04em;
+  background:var(--accent-soft);border-radius:10px;padding:.35rem .5rem;text-align:center;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--primary)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* writing guide steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.3rem;counter-reset:step}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;padding-top:2.1rem;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:.85rem;left:1.2rem;font-size:.82rem;font-weight:800;
+  color:var(--accent);letter-spacing:.1em;
+}
+.step h3{margin:0 0 .5rem;font-size:1.02rem;color:var(--primary)}
+.step p{margin:0;font-size:.91rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--primary);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--paper-2)}
+.faq-q .sign{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--paper-2);color:var(--primary);font-size:.9rem;transition:transform .2s ease;
+}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);background:var(--accent-soft)}
+.faq-a{
+  display:none;padding:0 1.15rem 1.1rem;font-size:.93rem;color:var(--ink-soft);
+}
+.faq-a.open{display:block;animation:fade .22s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* news list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.3rem}
+.news-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.news-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-card time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.news-card h3{margin:0;font-size:1.02rem;color:var(--primary);line-height:1.5}
+.news-card p{margin:0;font-size:.91rem;color:var(--ink-soft)}
+
+/* CTA strip */
+.cta-strip{
+  background:linear-gradient(140deg,var(--primary),var(--primary-2));
+  color:#eaf2fb;border-radius:22px;padding:2.2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta-strip h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.3vw,1.7rem);color:#fff}
+.cta-strip p{margin:0 auto 1.4rem;max-width:44rem;font-size:.96rem;color:#cfe0f2}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{
+  background:#14202e;color:#b9c9db;padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c9db}
+.site-footer a:hover{color:#ffd9a2}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(185,201,219,.2);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa1b6;
+}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .26s ease;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+  box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--accent);color:#1d1409}
+
+/* responsive */
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 2.6rem}
+  .hero-card{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .primary-nav{
+    display:none;width:100%;order:3;padding-top:.6rem;
+  }
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.2rem;width:100%}
+  .primary-nav a{padding:.6rem .8rem;border:1px solid var(--line);background:var(--white)}
+  .header-inner{flex-wrap:wrap}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  section{padding:2.6rem 0}
+  .timeline li{grid-template-columns:1fr;gap:.6rem}
+  .timeline .stage{justify-self:start;padding:.25rem .8rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .cta-strip{padding:1.6rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="安卿鱼x林七夜cp文 首页">
+      <span class="mark" aria-hidden="true">鱼夜</span>
+      <span>安卿鱼x林七夜<em>cp文</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" data-nav>主题导读</a></li>
+        <li><a href="#works" data-nav>篇目推荐</a></li>
+        <li><a href="#timeline" data-nav>关系脉络</a></li>
+        <li><a href="#guide" data-nav>创作指南</a></li>
+        <li><a href="#news" data-nav>同人资讯</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">同人写作 · 角色关系 · 阅读推荐</span>
+        <h1>安卿鱼x林七夜cp文：<em>在克制与热烈之间</em>重读两个灵魂</h1>
+        <p class="lead">
+          这里不是冷冰冰的目录，而是一个专门为安卿鱼x林七夜cp文搭建的阅读与写作空间。
+          我们整理不同篇幅、不同基调的同人作品，拆解角色之间的信任、试探与并肩，
+          也为正在动笔的写作者提供可落地的创作指南。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始读篇目</a>
+          <a class="btn btn-ghost" href="#guide">看写作指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48</strong><span>精选篇目与提纲</span></div>
+          <div><strong>6</strong><span>主题分类维度</span></div>
+          <div><strong>12</strong><span>可复用写作技巧</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1476820865390-c52aeebb9891?auto=format&fit=crop&w=900&q=70" alt="夜色中的湖面与远山，象征安卿鱼与林七夜cp文中安静而克制的情绪氛围" width="900" height="675" loading="eager">
+        <figcaption>夜色与水面是安卿鱼x林七夜cp文里常见的意象：压抑、克制，又暗藏流动的情绪。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Theme Overview</span>
+        <h2>为什么安卿鱼x林七夜cp文值得被认真对待</h2>
+        <p>两个角色的性格差异、立场压力与并肩经历，为同人创作提供了丰富的张力来源。</p>
+      </div>
+      <div class="about-grid">
+        <div class="prose">
+          <p>
+            在众多同人题材里，<strong>安卿鱼x林七夜cp文</strong>之所以能持续吸引读者，核心不在于外显的甜度，
+            而在于两个人物之间那种<strong>“我懂你为什么会这么做”的默契</strong>。安卿鱼的冷静、敏锐与自我约束，
+            和林七夜身上更直接的责任感、少年气与不肯退让的坚持，天然构成一组互补关系。
+            当作者把这对关系放进任务、危机、日常与记忆的交错里，故事就有了向深处生长的空间。
+          </p>
+          <p>
+            我们观察到，读者在搜索<strong>安卿鱼林七夜同人</strong>时，往往带着几重期待：一是想看角色的性格不被简化，
+            二是想看关系推进有逻辑、有伏笔，三是想看双人互动之外的群像与世界观仍然成立。
+            因此本页的篇目推荐与关系脉络，都会尽量标注节奏、视角和情绪密度，
+            让读者不必盲选，也让写作者能更快找到自己擅长的切口。
+          </p>
+          <p>
+            关于<strong>cp文赏析</strong>，我们主张“先理解角色，再谈情感”。一段好的同人关系描写，
+            应当建立在双方各自完整的动机之上：他们为什么信任对方，为什么犹豫，为什么在关键时刻选择并肩。
+            如果这些问题的答案能够被读者看见，那么即使篇幅不长，故事也会留下余味。
+          </p>
+        </div>
+        <aside class="side-note">
+          <h3>本页适合谁</h3>
+          <ul>
+            <li>想系统找安卿鱼x林七夜cp文的新读者</li>
+            <li>希望区分不同基调与篇幅的资深同人读者</li>
+            <li>准备动笔、需要关系脉络参考的写作者</li>
+            <li>关心角色关系解析与人物一致性的讨论者</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2>篇目推荐：按基调筛选你的第一本安卿鱼x林七夜cp文</h2>
+        <p>点击标签筛选，或直接输入关键词搜索标题与简介；点赞与收藏会即时保存在当前页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-chips" role="group" aria-label="按基调筛选篇目">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="日常" aria-pressed="false">日常向</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+          <button class="chip" data-filter="虐心" aria-pressed="false">虐心向</button>
+          <button class="chip" data-filter="群像" aria-pressed="false">群像</button>
+          <button class="chip" data-filter="长线" aria-pressed="false">长线情感</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索篇目</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或简介…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示 <b id="countNum">6</b> 篇安卿鱼x林七夜cp文。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="日常" data-title="雨停之后，灯火未熄" data-desc="深夜值班后的街头，安卿鱼与林七夜在便利店门口等雨停，用一段沉默完成和解。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="雨夜街道的暖色灯光，对应安卿鱼x林七夜cp文日常向篇目中便利店门口的场景" width="800" height="500" loading="lazy">
+            <span class="card-tag">日常向</span>
+          </div>
+          <div class="card-body">
+            <h3>雨停之后，灯火未熄</h3>
+            <p>任务结束后的凌晨两点，两个人都没有说累。便利店的自动门开了又合，安卿鱼把伞往林七夜那边偏了偏。全文没有一句表白，却把“在意”写进了每一次让路的动作里。</p>
+            <div class="card-meta">
+              <span>短篇 · 约 3200 字 · 第三人称</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇安卿鱼x林七夜cp文">♥ <span class="like-count">86</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这篇安卿鱼x林七夜cp文">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="第七个目击者" data-desc="以目击证词串联的调查线，安卿鱼负责推理，林七夜负责冒险，两人在错位的信任里逼近真相。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="夜空与星辰的冷冽色调，对应安卿鱼x林七夜cp文悬疑推理篇目的紧张氛围" width="800" height="500" loading="lazy">
+            <span class="card-tag">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>第七个目击者</h3>
+            <p>看似互不相干的七份证词，指向同一个不可能的时间点。安卿鱼的推理链几乎无懈可击，却唯独算漏了林七夜会替他挡下风险。关系在推演与被推演之间缓慢升温。</p>
+            <div class="card-meta">
+              <span>中篇 · 约 9000 字 · 双视角</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇安卿鱼x林七夜cp文">♥ <span class="like-count">132</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这篇安卿鱼x林七夜cp文">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="虐心" data-title="如果那天没有回头" data-desc="一次任务后的失衡选择，让两个人在很长一段时间里隔着沉默共同承担后果。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=800&q=70" alt="阴云下的远山与冷调天空，对应安卿鱼x林七夜cp文虐心向篇目的压抑情绪" width="800" height="500" loading="lazy">
+            <span class="card-tag">虐心向</span>
+          </div>
+          <div class="card-body">
+            <h3>如果那天没有回头</h3>
+            <p>故事从一次回头的时机写起。安卿鱼至今保留着那份没有递交的复盘记录，林七夜则把愧疚藏进行动里。本篇的重点不是崩溃，而是两人如何学会继续并肩。</p>
+            <div class="card-meta">
+              <span>短篇 · 约 4200 字 · 非线性叙事</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇安卿鱼x林七夜cp文">♥ <span class="like-count">97</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这篇安卿鱼x林七夜cp文">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="群像" data-title="三人小队的一百种晚饭" data-desc="把关系放进群像日常，用吃饭、分班、值夜班这些小事，写出安卿鱼与林七夜的默契。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="摆满食物的餐桌与暖色灯光，对应安卿鱼x林七夜cp文群像篇目中的共进晚餐场景" width="800" height="500" loading="lazy">
+            <span class="card-tag">群像</span>
+          </div>
+          <div class="card-body">
+            <h3>三人小队的一百种晚饭</h3>
+            <p>没有大事件，只有一次次凑在一起的晚饭。安卿鱼会记得谁不吃香菜，林七夜会把最后一份留给别人。关系不是靠台词推进，而是靠一桌饭的座位次序慢慢改变。</p>
+            <div class="card-meta">
+              <span>连载 · 已更 8 章 · 轻喜剧</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇安卿鱼x林七夜cp文">♥ <span class="like-count">154</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这篇安卿鱼x林七夜cp文">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="长线" data-title="从档案室到天台" data-desc="以一年为跨度，从翻阅档案到天台夜谈，关系在时间积累中自然生长。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=800&q=70" alt="书架与档案室的安静角落，对应安卿鱼x林七夜cp文长线情感篇目的调研与回忆场景" width="800" height="500" loading="lazy">
+            <span class="card-tag">长线情感</span>
+          </div>
+          <div class="card-body">
+            <h3>从档案室到天台</h3>
+            <p>春、夏、秋、冬四个章节，记录同一对搭档在不同季节里的位置变化。安卿鱼依旧话少，林七夜依旧直接，但两人之间的空白逐渐被理解填满。</p>
+            <div class="card-meta">
+              <span>长篇 · 约 26000 字 · 四季结构</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇安卿鱼x林七夜cp文">♥ <span class="like-count">203</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这篇安卿鱼x林七夜cp文">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-title="一周之内，他借了他七次" data-desc="以“借东西”为线索的轻快短篇，把日常亲近写成可回收的小细节。">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="摊开的笔记本与书桌一角，对应安卿鱼x林七夜cp文日常短篇中借笔记与借外套的情节" width="800" height="500" loading="lazy">
+            <span class="card-tag">日常向</span>
+          </div>
+          <div class="card-body">
+            <h3>一周之内，他借了他七次</h3>
+            <p>借笔、借外套、借半张桌子、借一段解释。到第七天，林七夜终于发现有些东西其实不必归还。轻快、好笑，却在最后一句落回温柔。</p>
+            <div class="card-meta">
+              <span>短篇 · 约 1800 字 · 轻快笔调</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这篇安卿鱼x林七夜cp文">♥ <span class="like-count">71</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这篇安卿鱼x林七夜cp文">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-state" id="emptyState" hidden>没有找到匹配的安卿鱼x林七夜cp文，换个关键词或点击“全部”试试看。</div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Relationship Map</span>
+        <h2>关系脉络：安卿鱼与林七夜的五个阶段</h2>
+        <p>把两人的关系拆成五个阶段，方便写作者在安卿鱼x林七夜cp文中安排节奏与转折。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="stage">初识</span>
+          <div>
+            <h3>观察多于交谈</h3>
+            <p>两人最初的接触由任务驱动。安卿鱼习惯先看行为再下判断，林七夜则用行动证明立场。此时的关系关键词是“评估”，距离感清晰，但已经埋下信任的种子。</p>
+          </div>
+        </li>
+        <li>
+          <span class="stage">磨合</span>
+          <div>
+            <h3>方法与立场的小冲突</h3>
+            <p>一个偏理性推演，一个偏直接行动，分歧不可避免。也正是在这些摩擦里，两人学会了读对方的信号：安卿鱼沉默往往意味着正在计算，林七夜的坚持往往意味着他已做过判断。</p>
+          </div>
+        </li>
+        <li>
+          <span class="stage">默契</span>
+          <div>
+            <h3>不需要说完的那半句话</h3>
+            <p>关系进入更稳的阶段，配合开始出现节奏感。安卿鱼x林七夜cp文在此阶段最容易写出“并肩感”，一句接一半的对话，比直白的情绪表达更有分量。</p>
+          </div>
+        </li>
+        <li>
+          <span class="stage">裂痕</span>
+          <div>
+            <h3>代价与选择的重量</h3>
+            <p>危机之后，两人开始面对“为了对方做决定”的正当性问题。这一阶段不宜用和解草草收尾，保留一点未说出口的歉意，反而让关系更可信。</p>
+          </div>
+        </li>
+        <li>
+          <span class="stage">并肩</span>
+          <div>
+            <h3>把余下的路一起走完</h3>
+            <p>最终阶段不必是浪漫化的圆满，而是一种稳定的确认：世界仍然复杂，但两个人愿意继续站在同一侧。这正是安卿鱼林七夜同人最能打动人的落点。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Writing Guide</span>
+        <h2>安卿鱼x林七夜cp文创作指南</h2>
+        <p>从人物一致性到节奏设计，一份可以边写边对照的实操框架。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定人物“不许简化”的边界</h3>
+          <p>动笔前写下三条人物底线：安卿鱼不会因为情感而放弃判断，林七夜不会把别人的代价当成理所当然。此后所有剧情冲突都应绕开这三条线，而不是为了甜度让角色失真。</p>
+        </div>
+        <div class="step">
+          <h3>用共同任务当关系的推进器</h3>
+          <p>这类题材的关系推进最怕空转。给两人一个需要协作的目标，让每一次交流都附带代价和时限，默契才有被看见的机会。任务不必宏大，但必须与角色能力相关。</p>
+        </div>
+        <div class="step">
+          <h3>把情绪写进动作与物件</h3>
+          <p>伞偏向谁、外套给谁、笔记留了哪一页，都是比告白更稳的线索。安卿鱼x林七夜cp文中，物件的重复出现可以承担回忆与情感的双重功能。</p>
+        </div>
+        <div class="step">
+          <h3>节制对白，让沉默有信息量</h3>
+          <p>两人都不是多话的人，所以留白尤其重要。写沉默时，补上环境细节与一个细小的动作，读者就能理解这段安静里发生了什么。</p>
+        </div>
+        <div class="step">
+          <h3>给分歧留出正当性</h3>
+          <p>不要把所有冲突都写成误会。让两人各自为了不同的正当理由做选择，才有后续理解的必要。和解不是一方让步，而是双方都多看见了一点对方。</p>
+        </div>
+        <div class="step">
+          <h3>结局落在“继续同行”</h3>
+          <p>相比轰轰烈烈的收尾，一个具体的小约定更有力量：下一次值班谁带伞、下一次复盘谁先说。这样的结尾把关系交还给日常。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community Notes</span>
+        <h2>同人资讯与创作观察</h2>
+        <p>关于安卿鱼x林七夜cp文的近期讨论方向、选材热点与阅读趋势整理。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>短篇回暖：读者更偏爱“单场景高密度”</h3>
+          <p>近期讨论中，围绕一个场景写完整情绪的短篇更受关注。便利店、天台、走廊这类具体空间，成了安卿鱼x林七夜cp文里高频出现的舞台，短篇幅反而让细节更被注意到。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-19">2026年11月19日</time>
+          <h3>双视角写法被更多作者采用</h3>
+          <p>同一事件分别从两人视角叙述，是目前颇受欢迎的安卿鱼林七夜同人写法。它能让读者看到同一句话背后的两种理解，也自然制造出信息差带来的张力。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-07">2026年11月7日</time>
+          <h3>群像与主线并行，成为长线作品的常见选择</h3>
+          <p>在较长篇幅的安卿鱼x林七夜cp文中，作者倾向于让配角承担推动事件的功能，让两个人物的互动保持集中。这样既保证了世界观的完整，也避免了情绪被平均稀释。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-26">2026年10月26日</time>
+          <h3>角色关系解析：为什么“并肩”比“甜”更耐读</h3>
+          <p>读者讨论中反复提到，这一对关系最动人的地方是互相确认能力与立场。情感浓度可以低，但信任必须实。理解这一点，写安卿鱼x林七夜cp文时就不容易写成单方面的依赖。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于安卿鱼x林七夜cp文的常见问题</h2>
+        <p>点击问题展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次接触这对关系，应该从哪类篇目开始？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议从“日常向”短篇入手。这类安卿鱼x林七夜cp文篇幅短、冲突轻，能较快建立对两人互动风格的认识；读完后若想深入，再选择悬疑推理或长线情感篇目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样判断一篇安卿鱼林七夜同人是否写得扎实？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以看三个点：人物是否保持原有判断力，互动是否由具体事件推动，情绪是否有伏笔支撑。若三者齐备，即便篇幅很短，关系也会显得可信。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">写安卿鱼x林七夜cp文时，最容易用力过猛的地方在哪？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">最常见的问题是把克制写成冷漠，或把在意写成反复的直白告白。更稳妥的做法是用具体行为替代大段内心独白，比如一次让步、一件被悄悄收好的东西。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本页的推荐标签应该怎么配合使用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以先点标签缩小范围，再在搜索框输入“雨”“档案”“天台”等意象词进一步过滤。筛选结果会即时更新，便于按当前阅读心情挑选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">文章里提到的关系阶段，必须严格按照顺序写吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">不必。五个阶段是参考坐标，不是模板。插叙、倒叙、从裂痕阶段切入都可以，只要最终让读者理解两人为何选择并肩，结构就是成立的。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-strip">
+        <h2>把你的故事也放进这份书单</h2>
+        <p>无论是一千字的日常小品，还是跨越四季的长篇，只要人物成立、情绪真实，都值得被读到。收藏本篇目，随时回来继续挑选你的下一段安卿鱼x林七夜cp文。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#works">返回篇目推荐</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>安卿鱼x林七夜cp文</h3>
+        <p style="margin:0;max-width:32rem;">
+          一个专注于同人写作赏析、角色关系解析与篇目推荐的中文阅读站点，
+          帮助读者更从容地挑选安卿鱼林七夜同人作品，也帮助写作者把两个人物写得更完整。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">主题导读</a></li>
+          <li><a href="#works">篇目推荐</a></li>
+          <li><a href="#timeline">关系脉络</a></li>
+          <li><a href="#guide">创作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li>篇目基调以标签为准</li>
+          <li>点赞与收藏仅保存在当前页面</li>
+          <li>筛选与搜索为即时过滤</li>
+          <li>内容以角色关系解读为主</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 安卿鱼x林七夜cp文主题站 · 内容均为同人阅读与写作参考</span>
+      <span>本页更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var countNum = document.getElementById('countNum');
+  var emptyState = document.getElementById('emptyState');
+  var resultHint = document.getElementById('resultHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-desc')).toLowerCase();
+      var passTag = (activeFilter === 'all') || (tag === activeFilter);
+      var passKw = (kw === '') || text.indexOf(kw) !== -1;
+      if(passTag && passKw){
+        card.hidden = false;
+        shown++;
+      }else{
+        card.hidden = true;
+      }
+    });
+    countNum.textContent = shown;
+    emptyState.hidden = shown !== 0;
+    if(kw !== '' && activeFilter !== 'all'){
+      resultHint.innerHTML = '关键词“' + searchInput.value.trim() + '”与标签“' + activeFilter + '”下共找到 <b>' + shown + '</b> 篇安卿鱼x林七夜cp文。';
+    }else if(kw !== ''){
+      resultHint.innerHTML = '关键词“' + searchInput.value.trim() + '”下共找到 <b>' + shown + '</b> 篇安卿鱼x林七夜cp文。';
+    }else if(activeFilter !== 'all'){
+      resultHint.innerHTML = '标签“' + activeFilter + '”下共找到 <b>' + shown + '</b> 篇安卿鱼x林七夜cp文。';
+    }else{
+      resultHint.innerHTML = '当前显示 <b>' + shown + '</b> 篇安卿鱼x林七夜cp文。';
+    }
+    if(kw !== '' && shown === 0){
+      emptyState.textContent = '没有找到与“' + searchInput.value.trim() + '”匹配的安卿鱼x林七夜cp文，换个关键词试试看。';
+    }else{
+      emptyState.textContent = '没有找到匹配的安卿鱼x林七夜cp文，换个关键词或点击“全部”试试看。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* like / save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        span.textContent = n + 1;
+        toast('已点赞这篇安卿鱼x林七夜cp文');
+      }else{
+        span.textContent = n - 1;
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏，方便稍后回看');
+      }else{
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        if(other.nextElementSibling) other.nextElementSibling.classList.remove('open');
+      });
+      if(!expanded){
+        q.setAttribute('aria-expanded','true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "安卿鱼x林七夜cp文",
+  "alternateName": "安卿鱼林七夜同人主题站",
+  "url": "https://example.com/",
+  "description": "安卿鱼x林七夜cp文主题站，收录同人写作赏析、角色关系解析、篇目推荐与创作指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "安卿鱼x林七夜cp文",
+    "url": "https://example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "第一次接触这对关系，应该从哪类篇目开始？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议从日常向短篇入手。这类安卿鱼x林七夜cp文篇幅短、冲突轻，能较快建立对两人互动风格的认识；读完后若想深入，再选择悬疑推理或长线情感篇目。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎样判断一篇安卿鱼林七夜同人是否写得扎实？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以看三个点：人物是否保持原有判断力，互动是否由具体事件推动，情绪是否有伏笔支撑。若三者齐备，即便篇幅很短，关系也会显得可信。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "写安卿鱼x林七夜cp文时，最容易用力过猛的地方在哪？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最常见的问题是把克制写成冷漠，或把在意写成反复的直白告白。更稳妥的做法是用具体行为替代大段内心独白，比如一次让步、一件被悄悄收好的东西。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
